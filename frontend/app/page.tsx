@@ -5,14 +5,16 @@ import { useAppDispatch } from "@/lib/hooks"
 import { Header } from "@/components/header"
 import { Footer } from "@/components/footer"
 import { HeroSection } from "@/components/sections/hero-section"
-import { FeaturedProducts } from "@/components/sections/featured-products"
-import { ShopByShape } from "@/components/sections/shop-by-shape"
-import { ShopByCategory } from "@/components/sections/shop-by-category"
-import { CustomizeSection } from "@/components/sections/customize-section"
+
+
 import { BrillanceSection } from "@/components/sections/brillance-section"
 import { TestimonialsSection } from "@/components/sections/testimonials-section"
 import { BlogSection } from "@/components/sections/blog-section"
 import { FeaturesSection } from "@/components/sections/features-section"
+import ShopByCategory from "@/components/sections/shop-by-category"
+import ShopByShape from "@/components/sections/shop-by-shape"
+import CustomizeSection from "@/components/sections/customize-section"
+import FeaturedProducts from "@/components/sections/featured-products"
 
 export default function Home() {
   const dispatch = useAppDispatch()
@@ -45,10 +47,10 @@ export default function Home() {
     <main className="min-h-screen bg-background">
       <Header />
       <HeroSection />
-      <FeaturedProducts />
-      <ShopByShape />
       <ShopByCategory />
+      <ShopByShape />
       <CustomizeSection />
+      <FeaturedProducts />
       <BrillanceSection />
       <TestimonialsSection />
       <BlogSection />

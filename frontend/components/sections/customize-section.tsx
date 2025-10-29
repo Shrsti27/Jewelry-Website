@@ -1,19 +1,37 @@
 "use client"
-import { Button } from "@/components/ui/button"
 
-export function CustomizeSection() {
+export default function CustomizeSection() {
   return (
-    <section className="py-16 md:py-24 px-4 md:px-8 bg-gradient-to-r from-amber-50 to-amber-100">
-      <div className="max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-2 gap-8 items-center">
-        <div>
-          <img src="/placeholder.svg?height=500&width=500" alt="Customize jewelry" className="w-full rounded-lg" />
-        </div>
-        <div>
-          <h2 className="text-3xl md:text-4xl font-bold mb-4">MAKE YOUR OWN</h2>
-          <p className="text-lg text-foreground/80 mb-6 leading-relaxed">
-            Design a piece that's truly yours, personalized, engraved, and crafted to reflect your unique style.
+    <section className="relative w-full h-[500px] md:h-[600px] lg:h-[700px] overflow-hidden">
+      {/* Background Image */}
+      <div className="absolute inset-0">
+        <img 
+          src="/assets/12.jpg" 
+          alt="Customize jewelry" 
+          className="w-full h-full object-cover object-center"
+        />
+        {/* Dark Overlay */}
+        {/* <div className="absolute inset-0 bg-black/30"></div> */}
+      </div>
+
+      {/* Content */}
+      <div className="relative h-full max-w-7xl mx-auto px-6 md:px-8 lg:px-12 flex items-center">
+        <div className="max-w-xl lg:max-w-2xl">
+          {/* Heading */}
+          <h2 className="text-4xl md:text-5xl lg:text-6xl xl:text-7xl font-light text-white mb-6 md:mb-8 tracking-[0.15em] leading-tight">
+            MAKE YOUR OWN
+          </h2>
+          
+          {/* Description */}
+          <p className="text-base md:text-lg lg:text-xl text-white/90 mb-8 md:mb-10 leading-relaxed font-light max-w-lg">
+            DESIGN A PIECE THAT'S TRULY YOURS , PERSONALIZED, ENGRAVED, AND CRAFTED TO REFLECT YOUR UNIQUE STYLE.
           </p>
-          <Button className="bg-accent hover:bg-accent/90 text-accent-foreground px-8 py-6 text-base">CUSTOMIZE</Button>
+          
+          {/* Button */}
+          <button className="group relative px-8 md:px-10 py-3 md:py-4 bg-transparent border-2 border-white text-white font-light tracking-[0.2em] text-sm md:text-base overflow-hidden transition-all duration-300 hover:text-black">
+            <span className="relative z-10">CUSTOMIZE</span>
+            <div className="absolute inset-0 bg-white transform -translate-x-full group-hover:translate-x-0 transition-transform duration-300"></div>
+          </button>
         </div>
       </div>
     </section>
